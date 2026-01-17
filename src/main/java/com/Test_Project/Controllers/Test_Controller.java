@@ -1,0 +1,16 @@
+package com.Test_Project.Controllers;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RequestMapping("/hello")
+@RestController
+public class Test_Controller {
+	
+	@GetMapping
+	public String Test() {
+		return "Go Ahead";
+	}
+
+}
